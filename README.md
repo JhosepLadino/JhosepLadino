@@ -19,7 +19,7 @@ Currently building: Web Portfolio — ASP.NET Core 8 · EF Core · Azure · Reac
 5+ years with Unity C#,3D tooling (Maya, HLSL shaders) and Sounddesign (Ableton, FMOD).
 Now applying that engineering discipline to enterprise web systems.
 
-📍 Vienna · 📫 [Gmail]jhosepladino@gmail.com · 💼 [LinkedIn]https://www.linkedin.com/in/jhosepladino/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B85nJG7JuQiyHUVuar18eOg%3D%3D
+📍 Vienna · 📫 [Gmail](jhosepladino@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/jhosepladino/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B85nJG7JuQiyHUVuar18eOg%3D%3D)
 
 
 <!--
